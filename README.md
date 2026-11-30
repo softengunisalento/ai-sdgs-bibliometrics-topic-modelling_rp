@@ -1,6 +1,6 @@
 # Replication package
 
-**Artificial Intelligence and the Sustainable Development Goals in the Age of Generative AI: A Bibliometric and Topic Modelling Analysis**
+**Artificial Intelligence and the Sustainable Development Goals after the Pandemic: A Bibliometric and Topic Modelling Analysis**
 
 Sara Matino, Luca Mainetti, Roberto Vergallo (University of Salento) and Adriana Grigorescu (SNSPA, Bucharest)
 
@@ -138,7 +138,7 @@ The R scripts are released under the MIT License. The CSV files and the figures 
 
 If you use this material, please cite the article:
 
-Matino, S., Mainetti, L., Vergallo, R., Grigorescu, A. (2026). Artificial Intelligence and the Sustainable Development Goals in the Age of Generative AI: A Bibliometric and Topic Modelling Analysis. *Heliyon*. DOI: [to be added]
+Matino, S., Mainetti, L., Vergallo, R., Grigorescu, A. (2026). Artificial Intelligence and the Sustainable Development Goals after the Pandemic: A Bibliometric and Topic Modelling Analysis. *Heliyon*. DOI: [to be added]
 
 ## Contact
 
